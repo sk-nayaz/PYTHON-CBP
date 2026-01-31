@@ -1,4 +1,5 @@
-# 🧪 Interactive Periodic Table (Python Tkinter)   ### (2nd Semester Python Course Based Project)
+# 🧪 Interactive Periodic Table (Python Tkinter)  
+#   (2nd Semester Python Course Based Project)
 
 A desktop GUI periodic table built using Python Tkinter.
 
